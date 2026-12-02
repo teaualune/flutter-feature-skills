@@ -68,7 +68,7 @@ Single-platform releases are first-class: only `-i` ⇒ iOS-only build **and** d
 
 ## Procedure
 
-1. **Resolve inputs** (table above), the adapter (section above) and the command: decide it once, before the first script run, as the adapter's "Command" says, and report it. Platforms to deploy = platforms being built. Building iOS: run the usage-key check (section above).
+1. **Resolve inputs** (table above), the adapter (section above) and the command: decide it once, before the first script run, as the adapter's "Command" says, and report it. Platforms to deploy = platforms being built. Building iOS: run the usage-key check (section above). For a script of the project's own, state the flag mapping and offer the template's update here, before step 2.
 2. **Preview when vague:** if the request left version/build numbers implicit, run the script with `--dry-run` and confirm the version change with the user before the real build.
 3. **Build**, with the command passed in as the adapter's "Command" says (`<command>` below; Flutter: `FLUTTER_CMD="<cmd>"`, or nothing when the ADAPT block pins the command):
 

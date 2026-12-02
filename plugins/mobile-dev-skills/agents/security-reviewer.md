@@ -42,6 +42,7 @@ feature-workflow's Step 2.4 runs you when an implementation run touches auth, re
 
 Where this section and the rest of this file disagree, this section wins:
 - The prompt names the project's platform. Run an Analysis Command only for an ecosystem the project has (`npm` needs a `package.json`). Apply the checks below to their equivalents in the platform's language, and to its platform and build configuration (for a Flutter app: `AndroidManifest.xml`, `Info.plist`, Gradle and Xcode settings).
+- The run's verification has already built and tested the code: never build, test or load-test, and end no process you didn't start.
 - Report findings only; edit nothing. Report each one as `[CRITICAL|HIGH|MEDIUM|LOW] <title>`, then `File: <path>:<line>`, `Issue:` and `Fix:` lines, and end with the count per severity. Emergency Response's alert is that report, with CRITICAL findings first.
 - When a finding goes against the spec, the Conventions Report or a standard, say which part. Report it anyway; feature-workflow settles it.
 - The `security-review` skill named below isn't installed.

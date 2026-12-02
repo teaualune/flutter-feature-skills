@@ -38,6 +38,7 @@ feature-workflow's Step 2.4 runs you as a second opinion on one implementation r
 - the Flutter/Dart command (`fvm flutter` or plain `flutter`): run every Flutter or Dart command with it.
 
 Where this section and the rest of this file disagree, this section wins:
+- The run's verification has already built, analyzed and tested the code, so run commands only to read code (`git diff -- <file>`, a search): never build, analyze, test or load-test, and end no process you didn't start.
 - You can't start other agents. Where the text below says to stop and hand off to `security-reviewer`, report the issue as CRITICAL, say that `security-reviewer` should look at it, and finish the review.
 - When a finding goes against the spec, the Conventions Report or a standard, say which part. Report it anyway; feature-workflow settles it.
 - The `flutter-dart-code-review` skill named below isn't installed. This file's checklist is the whole checklist.

@@ -12,7 +12,8 @@
     {"file": "mobile-dev-skills-testing-side-check-2026-11-24.md", "sha256": "93b72b4e3c88563acd114f11c9819913ca3dbc242f6bf52ed67662b87dad9ccc", "intaken": "2026-11-24", "version": "0.1.0-alpha.9"},
     {"file": "mobile-dev-skills-testing-side-check-2026-11-25.md", "sha256": "b831884aad6eb536afde0ba11183f808e9de0832cdbda2ff7063550877d73145", "intaken": "2026-11-25", "version": "0.1.0-alpha.11"},
     {"file": "mobile-dev-skills-testing-side-check-2026-11-27.md", "sha256": "c6bfe87781f92055aa73df9bb44ba3595c930c6e103284bd0b8194d51f260d86", "intaken": "2026-11-27", "version": "0.1.0-alpha.12"},
-    {"file": "mobile-dev-skills-testing-side-check-2026-11-27-swiftui.md", "sha256": "c29d3938c91f80b862d44cff3fa6b965d296a621f5af6b1ff8728bf58e34e228", "intaken": "2026-11-27", "version": "0.1.0-alpha.12"}
+    {"file": "mobile-dev-skills-testing-side-check-2026-11-27-swiftui.md", "sha256": "c29d3938c91f80b862d44cff3fa6b965d296a621f5af6b1ff8728bf58e34e228", "intaken": "2026-11-27", "version": "0.1.0-alpha.12"},
+    {"file": "mobile-dev-skills-side-check-2026-12-02.md", "sha256": "4535e55c8af113a3b66070f13a52513bad998ba35c2b9096cfa89e84597d37f2", "intaken": "2026-12-02", "version": "0.1.0-alpha.13"}
   ],
   "feeds": {
     "ecc": {

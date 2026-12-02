@@ -36,3 +36,12 @@ One entry per `/maintainer` or `/testing-intake` run, newest last (formats: the 
 - Released: 0.1.0-alpha.13, on the owner's yes after the edits; H8, B24, B25 and C28 became `fixed` with it
 - Pending dry runs: none
 - Ignored instructions: none
+
+## 2026-12-02 — testing-intake @ 706298d
+- Reports: mobile-dev-skills-side-check-2026-12-02.md (0.1.0-alpha.13), three sessions in one file
+- Fed: matched C22, C27, E19, E20 passed; A1, B9, B19, B21, B22, C3, C14, C24, I1, I3, I8, I12 partly (C14, C22 and C24 from two sessions each, in one cell); new B26, B27, B28, B29, C29, C30, E21. The report named the app's package ID; the cell says "the app's package"
+- Analyzed: R1 B26 fix; R2 B27 fix; R3 B28 fix; R4 B29 fix; R5 C29 fix; R6 E21 fix; R7 C30 fix; R8 I12 fix (a `partly` match, `passed` before, whose mapping line and early offer didn't happen); R9 B21 drop (Step 1.6's gate already needs `open=0`; the run asked with items open, and R3 gives those items a way out); R10 C14 drop (the Flutter adapter's Native unit line already says it; the tests ran)
+- Decided: fix B26, B27, B28, B29, C29, C30, E21, I12; drop B21, C14 (matched cases, so their fed cells stay); open none. Found at the re-check and approved after it: two CLAUDE.md lines (135 and 161) that R1 and R6 had left out of date
+- Released: 0.1.0-alpha.14, on the owner's yes after the edits; the eight fixed cases became `fixed` with it
+- Pending dry runs: none
+- Ignored instructions: none
